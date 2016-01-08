@@ -130,4 +130,6 @@ This is applicable for the power requirements of 12V and 10A.
 
 Mechanical appliances like motors , servos etc. And thus saving batteries which were earlier used to run motors.
 
+this circuit can provide varying duty cycle to control rpm of motors.
+
 Charging of lead acid batteries.
